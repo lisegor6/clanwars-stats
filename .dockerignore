@@ -1,0 +1,15 @@
+.git
+.env
+.venv
+__pycache__
+.pytest_cache
+.ruff_cache
+work
+outputs
+reports
+data
+!app/village/data
+!app/village/data/catalogue.json
+!app/village/data/catalogue.sha256
+!app/village/data/level-review.json
+*.xlsx

@@ -1,0 +1,12 @@
+{
+  "state": "inWar",
+  "season": "2026-09",
+  "clans": [
+    {"tag": "#P0LYQ2", "name": "Sanitized Clan"},
+    {"tag": "#Q8G", "name": "Opponent"}
+  ],
+  "rounds": [
+    {"warTags": ["#2PQL", "#8YVQ", "#G2RJ", "#0"]},
+    {"warTags": ["#0"]}
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "resolution-ledger-v1",
+  "obtained_at": "2026-10-01",
+  "catalogue_accepted": false,
+  "level_only_catalogue_accepted": true,
+  "level_only_version": "levels-20261002-b5a7630b959694b7acaf83db",
+  "historical_acceptance_note": "The old all-costs-and-times catalogue was never approved. The owner cancelled costs, timers, equipment and helpers; the separate reviewed level-only catalogue is packaged.",
+  "owner_corroboration": {
+    "obtained_at": "2026-10-01",
+    "confirmed_features": ["Builder Apprentice", "Lab Assistant", "Alchemist", "Gold Pass ore exchange"],
+    "numeric_id_binding_confirmed": false,
+    "reason": "Owner supplied displayed helper names and levels in chat, not an ID-labelled mapping. Two export helper records have the same level; symbolic identity cannot disambiguate them. Private current levels are not copied into release data."
+  },
+  "scope_version": "home-builder-levels-without-equipment-helpers-v2",
+  "source_versions": {
+    "pinned": "c6967314d7281bb87c362993e2635e58cd77b351",
+    "feed_snapshot": "ff2b72ec8a71b403d247b061c5d0edb0c59dfe0dbea8f199f3451de2ece26cb8",
+    "official_gold_pass": "published 2026-02-16, effective 2026-03-01, rechecked 2026-10-01",
+    "publisher_export_contract": "ClashKingInc/clashy.py c7bc3027280fbd5fd71e8c632b1695ccb4c7651a (26.9.1), coc/game_data.py helper export mapping"
+  },
+  "decisions": [
+    {
+      "entity": "worker:gear_up,boto,bob,bob_hut",
+      "field": "runtime_special_conditions",
+      "status": "typed_v4_condition_evidence_20261002",
+      "evidence_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/full-patch-notes-bb2/",
+      "reason": "Completed export counters prove completed specials without reconstructing historical task order. Future cross-village eligibility requires one dated consistent export, including equal-time external conflict checks. B.O.B tasks are ANY completed objectives, not a fabricated order; still-unfinished OR planning and uncertain Master Builder release remain explicit limitations. Manual builder capacities are not inferred from huts. B.O.B Home slot is a cross-village entitlement, not the generic CSV TH1 purchase gate. Earliest ordinary unlock TH10 follows the required Mortar gear-up."
+    },
+    {
+      "entity": "home:supercharge",
+      "field": "same_instance_and_payable_price",
+      "status": "same_copy_binding_with_conditional_price_20261002",
+      "evidence_url": "https://support.supercell.com/clash-of-clans/en/articles/supercharge-2-2.html",
+      "reason": "Reviewed source branches require their globally maximum ordinary parent. Anonymous copies are paired injectively by observed parent level; another maxed copy cannot supply the prerequisite. Phase/history remain catalogue-versioned. Base price is retained, but future payable price is unknown when an export cannot prove the half-price re-supercharge entitlement after reset. No fabricated full-price payable sum or completion from a timer. Consumed-building lineage remains separately unfinished."
+    },
+    {
+      "entity": "1000015:sc,1000077:sc",
+      "field": "required_hall",
+      "status": "official_announcement_field_override_20261002",
+      "canonical": 18,
+      "raw_primary": 17,
+      "evidence_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/august-update-3/",
+      "reason": "Dated August announcement explicitly names these two TH18 supercharge additions. Override only this gate, preserve price/time and unresolved reset/discount/timer mechanics; unexpected source gates fail closed."
+    },
+    {
+      "entity": "builder:1000042,1000049",
+      "field": "ordinal_acquisitions",
+      "status": "primary_named_arrays_and_official_unlock_20261002",
+      "evidence_url": "https://game-assets.clashofclans.com/edaa611bbb095ac871fc3a692ae1a3251b5f2843/logic/globals.csv",
+      "reason": "Named NumberArray cost/time entries bind to explicit construction ordinals, not object levels. Explicit primary hall count increases corroborate gates. First Reinforcement Camp at BH6 is an automatic free unlock according to the official Builder Base 2.0 announcement. Generic shop value must not be charged for that copy. Missing operation values remain unknown."
+    },
+    {
+      "entity": "builder:stage2",
+      "field": "automatic_initial_copies",
+      "status": "official_unlock_model_20261002",
+      "evidence_url": "https://supercell.com/en/games/clashofclans/blog/news/new-battle-copter-and-troop-abilities/",
+      "reason": "BH6 opens Outpost, Reinforcement Camp, one resource storage/collector of each type, one Archer Tower and ten walls at level one. Only those acquisitions are free; later upgrades and other new copies remain chargeable. Model requires compatible explicit availability. Missing mandatory automatic records are inconsistent, never inserted into observations or completed history."
+    },
+    {
+      "entity": "seasonal:CraftingStation,modules",
+      "field": "permanent_full_scope",
+      "status": "implemented_separate_seasonal_projection_20261002",
+      "canonical": {"station_classification": "seasonal_non_upgradeable", "module_classification": "seasonal_upgradeable", "included_in_permanent_full": false, "displayed_and_calculated_separately": true},
+      "evidence_url": "https://supercell.com/en/games/clashofclans/blog/news/the-awesome-quest-is-here/",
+      "reason": "Original specification excludes temporary seasonal content from ordinary permanent full but requires special mechanics to remain visible. The current August crafted phase starts at TH11. Generic station CSV TH17 is not an upgrade cap for this phase, and missing station lvl is not fabricated as purchased level1. Module IDs bind to their parent and primary TID. An end date remains unconfirmed; no season-end/full ETA is invented. Active or unknown shared-builder occupancy suppresses the permanent calendar estimate."
+    },
+    {
+      "entity": "28000003,28000005;1000053,1000080",
+      "field": "builder_hero_initial_acquisition",
+      "status": "primary_relation_verified_20261002",
+      "canonical": {"paid_once_by_altar": true, "initial_hero_unlock": "one free milestone", "copter_initial_level": 15, "copter_bh_gate": 8},
+      "evidence_url": "https://game-assets.clashofclans.com/edaa611bbb095ac871fc3a692ae1a3251b5f2843/logic/buildings.csv",
+      "reason": "Primary buildings IsHeroBarrack/VillageType=1 and exact HeroType bind the altar to the primary hero. Both hall gates are checked; initial level does not charge the altar cost twice. Numeric hero identity remains independently bound by publisher TID. Missing, duplicate or unknown acquisition relation fails closed."
+    },
+    {
+      "entity": "facility:pet-house",
+      "field": "conjunctive_requirements",
+      "status": "normalized_and_primary_corroborated_20261002",
+      "canonical": "Entity unlock level and current-level facility gate collapse to the strongest requirement for the same monotonic facility.",
+      "reason": "Level>=1 AND level>=5 is level>=5, not two separate houses. This removes false comparison disagreements without removing the higher prerequisite. Distinct facilities remain distinct; missing references remain unknown."
+    },
+    {
+      "entity": "1000027,1000071",
+      "field": "ordinary_target_level_price_and_time",
+      "canonical": {"1000027:5": {"gold": 4000000, "seconds": 259200}, "1000071:1": {"elixir": 30000, "seconds": 3600}},
+      "status": "primary_source_selected_by_owner_20261001",
+      "evidence_url": "https://game-assets.clashofclans.com/edaa611bbb095ac871fc3a692ae1a3251b5f2843/logic/buildings.csv",
+      "csv_sha256": "b33045b969bb91a728c0625755e7e4dea90639da95ad351347ef7a7660d593fd",
+      "source_last_modified": "2026-09-08T17:02:49Z",
+      "superseded": {"1000027:5": {"gold": 4200000, "seconds": 432000}, "1000071:1": {"elixir": 800000, "seconds": 86400}},
+      "reason": "Owner explicitly selected the newly found Supercell source over previously supplied values. The primary building adapter uses explicit target levels and preserves source checksums. This does not prove current patch, completeness, all prerequisites, counts or special branches; historical decisions remain below. Research snapshots are not release assets."
+    },
+    {
+      "entity": "helpers:93000000,93000001,93000002",
+      "field": "upgrade_duration",
+      "canonical": {"seconds": 0, "queue": null},
+      "status": "owner_confirmed_in_game_20261001",
+      "reason": "Owner explicitly confirms that buying the next level is instantaneous for Builder Apprentice, Lab Assistant and Alchemist. This does not assert any boost duration, price, hall cap, cooldown or automatic acceleration policy.",
+      "test_id": "test_helper_publisher_identity_is_distinct_from_official_nonupgradeable_mechanics"
+    },
+    {
+      "entity": "publisher:helper-export-ids",
+      "step": "identity",
+      "field": "versioned_numeric_mapping",
+      "canonical": {"93000000": "Builder's Apprentice", "93000001": "Lab Assistant", "93000002": "Alchemist", "93000003": "Prospector"},
+      "status": "publisher_contract_verified_not_supercell_id_attestation",
+      "effective_game_patch": null,
+      "evidence_url": "https://raw.githubusercontent.com/ClashKingInc/clashy.py/c7bc3027280fbd5fd71e8c632b1695ccb4c7651a/coc/game_data.py",
+      "feed_snapshot": "ff2b72ec8a71b403d247b061c5d0edb0c59dfe0dbea8f199f3451de2ece26cb8",
+      "reason": "The versioned public SDK maps export helpers item.data via StaticData helper IDs. Its helper definitions and the checksummed feed agree. This supplies the missing publisher mapping independently of equal owner levels. Supersedes the historical unresolved numeric mapping below for this source version only, not future feeds. Supercell's separate primary description determines Prospector's non-upgradeable seasonal mechanics; feed paid levels for Prospector are rejected. Helper upgrade duration remains unknown: boost_time describes helper work, not the duration of buying an upgrade.",
+      "test_id": "test_helpers_use_versioned_mapping_and_official_prospector_mechanics"
+    },
+    {
+      "entity": "symbolic:Prospector",
+      "numeric_id": null,
+      "step": "all",
+      "field": "progression_mechanics",
+      "raw_pinned": {"dataId": 93000002, "levels": 1, "upgradeCost": 0},
+      "raw_feed": {"dataId": 93000003, "levels": 7, "currency": "Gems"},
+      "canonical": {"classification": "seasonal_non_upgradeable", "upgrade_steps": [], "gem_upgrade_cost": 0, "upgrade_duration": 0, "acquisition": "Gold Pass season reward"},
+      "status": "mechanics_verified_numeric_identity_unresolved",
+      "effective_game_patch": "Gold Pass 2026-03-01",
+      "evidence_url": "https://supercell.com/en/games/clashofclans/blog/news/big-changes-are-coming-to-gold-pass/",
+      "reason": "Primary source explicitly states no Gem cost and no upgrades. Applies to the symbolic helper, not an unproven ID binding.",
+      "test_id": "test_official_prospector_rule_does_not_assign_numeric_id"
+    },
+    {
+      "entity": 93000002,
+      "step": "identity",
+      "field": "helper_mapping",
+      "raw_pinned": "Prospector",
+      "raw_feed": "Alchemist",
+      "canonical": null,
+      "status": "unresolved",
+      "effective_game_patch": null,
+      "evidence_url": "https://support.supercell.com/clash-of-clans/en/articles/helpers-2.html",
+      "reason": "Official helper descriptions do not prove export numeric IDs. Need a versioned mapping or confirmed UI/export mapping, without verification tokens.",
+      "test_id": "test_aliases_and_collision_never_silently_skipped"
+    },
+    {
+      "entity": 1000027,
+      "step": "ordinary:5",
+      "field": "base_gold_cost",
+      "raw_pinned": 4200000,
+      "raw_feed": 4000000,
+      "canonical": {"gold": 4200000, "seconds": 432000},
+      "status": "owner_reported_current_undiscounted_values",
+      "effective_game_patch": null,
+      "evidence_url": "https://supercell.com/en/games/clashofclans/blog/release-notes/the-february-update-has-escaped/",
+      "reason": "Owner supplied current undiscounted level4-to5 price 4200000 Gold and duration 5 days on 2026-10-01. Record this as owner corroboration, not a quote or verification from the linked patch notes. This resolves these fields only, not whole-catalogue approval.",
+      "test_id": "test_public_inferno_attached_branch_keeps_ordinary12"
+    },
+    {
+      "entity": 1000071,
+      "step": "ordinary:1",
+      "field": "construction_cost_duration_unlock",
+      "raw_pinned": {"elixir": 800000, "seconds": 86400, "town_hall": 7},
+      "raw_feed": {"elixir": 30000, "seconds": 3600, "town_hall": 4},
+      "canonical": {"town_hall": 4, "elixir": 800000, "seconds": 86400},
+      "status": "official_unlock_owner_reported_cost_duration",
+      "effective_game_patch": "May Update 2026-05-26 for early Hero access; current support confirms Hero Hall unlock",
+      "evidence_url": "https://support.supercell.com/clash-of-clans/en/articles/about-heroes-pets-9.html",
+      "reason": "Current official support confirms Hero Hall unlock at TH4. Owner supplied first-construction price 800000 Elixir and duration 1 day on 2026-10-01. Cost/duration provenance is the owner statement, not the linked official support article. Other levels/automatic unlock semantics are not approved by this decision.",
+      "test_id": "test_missing_caps_levels_and_unknown_fields_visible"
+    },
+    {
+      "entity": 4000000,
+      "step": "ordinary:1..4",
+      "field": "source_step_cost_time_semantics",
+      "raw_pinned": {"level1_cost": 0, "level2_cost": 10000, "level3_cost": 50000, "level2_seconds": 1800},
+      "raw_feed": {"level1_cost": 10000, "level2_cost": 50000, "level1_seconds": 0, "level2_seconds": 3600},
+      "canonical": null,
+      "status": "unresolved_hypothesis_cost_target_vs_next_level",
+      "effective_game_patch": null,
+      "evidence_url": "https://assets.clashk.ing/static_data.json",
+      "reason": "Observed costs resemble a shifted step sequence; durations do not fully align. Need adapter/source-generation contract or confirmed game transitions. Raw same-row differences are not necessarily game-data errors.",
+      "test_id": "test_missing_fields_are_reported_and_invalid_schema_does_not_drop_row"
+    }
+  ],
+  "owner_scope_change_20261002": {
+    "metric": "sum(completed_level * copies) / sum(max_level_at_current_hall * copies)",
+    "excluded_categories": ["equipment", "helpers"],
+    "removed_features": ["cost calculation", "ETA and timer forecasts", "discount scenarios", "builder capacities", "future cross-village worker planning"],
+    "preserved": ["raw observations", "archived preferences", "completed upgrade history", "hall history", "read-only private UI", "cards", "official API levels"]
+  },
+  "remaining_required_scope": ["consumed-building merge lineage and complete level/count source inventory", "crafted phase validity and seasonal history", "effective game patch attestation and level-only runtime catalogue approval", "critical router coverage and extracted archive acceptance"],
+  "usage_status": "Public research snapshots only. Code MIT license does not resolve all underlying game-data/assets rights; no images downloaded, no production catalogue packaged."
+}

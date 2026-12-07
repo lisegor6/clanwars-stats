@@ -1,0 +1,3 @@
+services:
+  bot:
+    image: clanwars-stats-bot:attention-20261004

@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clanwars-stats"
+version = "0.1.0"
+description = "Production-oriented Telegram statistics bot for Clash of Clans wars"
+requires-python = ">=3.12"
+dependencies = [
+  "Pillow==12.3.0",
+  "aiogram>=3.7,<4",
+  "alembic>=1.13,<2",
+  "APScheduler>=3.10,<4",
+  "asyncpg>=0.29,<1",
+  "httpx>=0.27,<1",
+  "openpyxl>=3.1,<4",
+  "pydantic-settings>=2.3,<3",
+  "SQLAlchemy[asyncio]>=2.0,<3",
+  "structlog>=24.1,<26",
+]
+
+[project.optional-dependencies]
+dev = [
+  "mypy>=1.11,<2",
+  "pip-audit>=2.7,<3",
+  "pytest>=8,<10",
+  "pytest-asyncio>=0.23,<2",
+  "pytest-cov>=5,<8",
+  "ruff>=0.6,<1",
+  "types-openpyxl>=3.1,<4",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+markers = [
+  "integration: requires the PostgreSQL service from docker-compose.test.yml",
+]
+
+[tool.coverage.run]
+# SQLAlchemy's async bridge switches greenlets inside async handlers. Track that
+# concurrency explicitly; no source paths or difficult branches are excluded.
+concurrency = ["thread", "greenlet"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.mypy]
+python_version = "3.12"
+check_untyped_defs = true
+no_implicit_optional = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+exclude = ["tests"]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+"app.village" = ["assets/*.ttf", "assets/*.txt", "data/*.json", "data/*.sha256", "data/*.txt"]

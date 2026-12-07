@@ -1,0 +1,24 @@
+{
+  "state": "inWar",
+  "teamSize": 15,
+  "attacksPerMember": 2,
+  "preparationStartTime": "20260925T120000.000Z",
+  "startTime": "20260926T120000.000Z",
+  "endTime": "20260927T120000.000Z",
+  "clan": {
+    "tag": "#P0LYQ2",
+    "name": "Sanitized Clan",
+    "members": [{
+      "tag": "#2PP", "name": "Sanitized Player", "townhallLevel": 16,
+      "mapPosition": 1,
+      "attacks": [{
+        "attackerTag": "#2PP", "defenderTag": "#8QG", "stars": 1,
+        "destructionPercentage": 50, "order": 4, "duration": 120
+      }]
+    }]
+  },
+  "opponent": {
+    "tag": "#Q8G", "name": "Sanitized Opponent",
+    "members": [{"tag": "#8QG", "townhallLevel": 16, "mapPosition": 1}]
+  }
+}

@@ -1,0 +1,8 @@
+Noto Sans variable font, Latin/Greek/Cyrillic.
+Source: https://github.com/google/fonts
+Pinned commit: 8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5
+Path: ofl/notosans/NotoSans[wdth,wght].ttf
+Obtained: 2026-10-01 over verified HTTPS.
+SHA-256: bfb7bb691513f12e734dc346c03a03f784912432d7e3fa8e56efcf906fe86b3d
+Redistributed under SIL Open Font License 1.1; see OFL-NotoSans.txt.
+No Supercell/third-party game image assets included.

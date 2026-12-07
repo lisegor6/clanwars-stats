@@ -1,0 +1,27 @@
+services:
+  test-postgres:
+    image: postgres:16-alpine@sha256:721873c34ceb9f8d8fc265984940dc982404c105f19ad51be9fdc5970a6080ea
+    environment:
+      POSTGRES_DB: clanwars_test
+      POSTGRES_USER: clanwars_test
+      POSTGRES_PASSWORD: test-only-password
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U clanwars_test -d clanwars_test"]
+      interval: 2s
+      timeout: 2s
+      retries: 20
+
+  tests:
+    build:
+      context: .
+      dockerfile: Dockerfile.test
+    environment:
+      TEST_DATABASE_URL: postgresql+asyncpg://clanwars_test:test-only-password@test-postgres:5432/clanwars_test
+      DATABASE_URL: postgresql+asyncpg://clanwars_test:test-only-password@test-postgres:5432/clanwars_test
+      TELEGRAM_BOT_TOKEN: 123456789:test-placeholder-token
+      COC_API_TOKEN: test-placeholder-token
+      INITIAL_ADMIN_IDS: 1001
+      REPORTS_DIR: /tmp/test-reports
+    depends_on:
+      test-postgres:
+        condition: service_healthy

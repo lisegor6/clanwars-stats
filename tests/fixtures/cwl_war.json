@@ -1,0 +1,24 @@
+{
+  "state": "warEnded",
+  "teamSize": 15,
+  "attacksPerMember": 1,
+  "startTime": "20260926T120000.000Z",
+  "endTime": "20260927T120000.000Z",
+  "clan": {
+    "attacks": 1,
+    "tag": "#P0LYQ2", "name": "Sanitized Clan",
+    "members": [{
+      "tag": "#2PP", "name": "Sanitized Player", "townhallLevel": 17,
+      "mapPosition": 1,
+      "attacks": [{
+        "attackerTag": "#2PP", "defenderTag": "#8QG", "stars": 3,
+        "destructionPercentage": 100, "order": 1
+      }]
+    }]
+  },
+  "opponent": {
+    "attacks": 0,
+    "tag": "#Q8G", "name": "Sanitized Opponent",
+    "members": [{"tag": "#8QG", "townhallLevel": 16, "mapPosition": 1}]
+  }
+}

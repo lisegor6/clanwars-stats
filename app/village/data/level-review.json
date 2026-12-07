@@ -1,0 +1,3856 @@
+{
+  "asset_hash": "edaa611bbb095ac871fc3a692ae1a3251b5f2843",
+  "catalogue_sha256": "31b8d03377189554f3239995984c3b65d16654d53c98f5989363c6d0493480f5",
+  "catalogue_version": "levels-20261002-b5a7630b959694b7acaf83db",
+  "effective_source_timestamp": "2026-09-08T17:02:49+00:00",
+  "inventory": [
+    {
+      "id": 1000001,
+      "name": "Town Hall",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000014,
+      "name": "Clan Castle",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000005,
+      "name": "Gold Storage",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000003,
+      "name": "Elixir Storage",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000024,
+      "name": "Dark Elixir Storage",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000004,
+      "name": "Gold Mine",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000002,
+      "name": "Elixir Collector",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000023,
+      "name": "Dark Elixir Drill",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000000,
+      "name": "Army Camp",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000007,
+      "name": "Laboratory",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000006,
+      "name": "Barracks",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000026,
+      "name": "Dark Barracks",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000020,
+      "name": "Spell Factory",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000029,
+      "name": "Dark Spell Factory",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000059,
+      "name": "Siege Workshop",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000071,
+      "name": "Hero Hall",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000068,
+      "name": "Pet House",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000070,
+      "name": "Blacksmith",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000015,
+      "name": "Builders Hut",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000064,
+      "name": "BOBs Hut",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000093,
+      "name": "Helper Hut",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000010,
+      "name": "Wall",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000008,
+      "name": "Cannon",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000009,
+      "name": "Archer Tower",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000013,
+      "name": "Mortar",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000012,
+      "name": "Air Defense",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000011,
+      "name": "Wizard Tower",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000019,
+      "name": "Hidden Tesla",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000028,
+      "name": "Air Sweeper",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000032,
+      "name": "Bomb Tower",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000021,
+      "name": "X-Bow",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000027,
+      "name": "Inferno Tower",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000031,
+      "name": "Eagle Artillery",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000067,
+      "name": "Scattershot",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000072,
+      "name": "Spell Tower",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000077,
+      "name": "Monolith",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000084,
+      "name": "Multi Archer Tower",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000085,
+      "name": "Ricochet Cannon",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000079,
+      "name": "Multi Gear Tower",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000089,
+      "name": "Firespitter",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000086,
+      "name": "Revenge Tower",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000102,
+      "name": "Super Wizard Tower",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000097,
+      "name": "Crafting Station",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000022,
+      "name": "Barbarian King Altar",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000025,
+      "name": "Archer Queen Altar",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000030,
+      "name": "Grand Warden Altar",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000066,
+      "name": "Royal Champion Altar",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000016,
+      "name": "Communications mast",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000017,
+      "name": "Goblin Hall",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000018,
+      "name": "Goblin Hut",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000060,
+      "name": "Tutorial Cannon",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000061,
+      "name": "Goblin Castle",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000062,
+      "name": "Foreboding Cave",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000069,
+      "name": "Goblin Boss TH",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000073,
+      "name": "TroopCage",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000074,
+      "name": "DragonLair",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000075,
+      "name": "SpellCage",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000076,
+      "name": "PEKKAs Playhouse",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000083,
+      "name": "Sour Elixir Cauldron",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000090,
+      "name": "PetCage",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000091,
+      "name": "DefenseTroopCage",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000092,
+      "name": "DirectHeroChallengeMainBuilding",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000098,
+      "name": "GenericSpellCage",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000099,
+      "name": "GenericTroopCage",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000100,
+      "name": "DefenseGenericTroopCage",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000101,
+      "name": "DirectHeroChallengeGenericMainBuilding",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000103,
+      "name": "Town Hall 18 Teaser",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000104,
+      "name": "Town Hall 17 Upgrading",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000087,
+      "name": "Unused2",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000088,
+      "name": "Unused3",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000094,
+      "name": "Unused4",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000095,
+      "name": "Unused5",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000096,
+      "name": "Unused6",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "buildings"
+    },
+    {
+      "id": 1000034,
+      "name": "BB Builder Hall",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000038,
+      "name": "BB Gold Storage",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000036,
+      "name": "BB Elixir Storage",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000037,
+      "name": "BB Gold Mine",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000035,
+      "name": "BB Elixir Collector",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000042,
+      "name": "BB Army Camp",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000049,
+      "name": "BB Reinforcement Camp",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000046,
+      "name": "BB Star Laboratory",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000040,
+      "name": "BB Barracks",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000078,
+      "name": "BB OTTOs Outpost",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000082,
+      "name": "BB Healing Hut",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000065,
+      "name": "BB BOB Control",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000058,
+      "name": "BB Gem Mine",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000039,
+      "name": "BB Clock Tower",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000053,
+      "name": "BB Battle Machine Altar",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000080,
+      "name": "BB Battle Copter Altar",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000033,
+      "name": "BB Wall",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000044,
+      "name": "BB Cannon",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000048,
+      "name": "BB Archer Tower",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000041,
+      "name": "BB Double Cannon",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000050,
+      "name": "BB Firecrackers",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000055,
+      "name": "BB Crusher",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000043,
+      "name": "BB Hidden Tesla",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000051,
+      "name": "BB Guard Post",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000054,
+      "name": "BB Air Bombs",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000045,
+      "name": "BB Multi Mortar",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000056,
+      "name": "BB Roaster",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000057,
+      "name": "BB Giant Cannon",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000052,
+      "name": "BB Mega Tesla",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000063,
+      "name": "BB Lava Launcher",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000081,
+      "name": "BB X-Bow",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 1000047,
+      "name": "BB Builders Hut",
+      "reason": "represented_canonical_export_id",
+      "table": "buildings"
+    },
+    {
+      "id": 4000000,
+      "name": "Barbarian",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000001,
+      "name": "Archer",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000003,
+      "name": "Giant",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000002,
+      "name": "Goblin",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000004,
+      "name": "Wall Breaker",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000005,
+      "name": "Balloon",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000006,
+      "name": "Wizard",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000007,
+      "name": "Healer",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000008,
+      "name": "Dragon",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000009,
+      "name": "PEKKA",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000023,
+      "name": "Baby Dragon",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000024,
+      "name": "Miner",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000059,
+      "name": "Electro Dragon",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000053,
+      "name": "Yeti",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000054,
+      "name": "Yetimite",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000065,
+      "name": "Dragon Rider",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000095,
+      "name": "Electro Titan",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000110,
+      "name": "Root Rider",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000132,
+      "name": "Thrower",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000177,
+      "name": "Meteor Golem",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000178,
+      "name": "Meteormite",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000179,
+      "name": "Defensive Meteor Golem",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000180,
+      "name": "Defensive Meteormite",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000010,
+      "name": "Minion",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000011,
+      "name": "Hog Rider",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000012,
+      "name": "Valkyrie",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000013,
+      "name": "Golem",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000014,
+      "name": "Golemite",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000015,
+      "name": "Witch",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000016,
+      "name": "Skeleton",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000017,
+      "name": "Lava Hound",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000018,
+      "name": "Lava Pup",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000077,
+      "name": "Defensive Lava Hound",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000022,
+      "name": "Bowler",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000058,
+      "name": "Ice Golem",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000069,
+      "name": "Defensive Ice Golem",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000082,
+      "name": "Headhunter",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000097,
+      "name": "Apprentice Warden",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000123,
+      "name": "Druid",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000124,
+      "name": "Bear",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000150,
+      "name": "Furnace",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000149,
+      "name": "Firemite Spawn",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000151,
+      "name": "Furnace_DEF",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000152,
+      "name": "Firemite Spawn_DEF",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000026,
+      "name": "Super Barbarian",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000027,
+      "name": "Super Archer",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000029,
+      "name": "Super Giant",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000055,
+      "name": "Sneaky Goblin",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000028,
+      "name": "Super Wall Breaker",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000057,
+      "name": "Rocket Balloon",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000083,
+      "name": "Super Wizard",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000081,
+      "name": "Super Dragon",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000063,
+      "name": "Inferno Dragon",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000056,
+      "name": "Super Miner",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000147,
+      "name": "Super Yeti",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000148,
+      "name": "Electromite",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000084,
+      "name": "Super Minion",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000086,
+      "name": "Defensive Super Minion",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000098,
+      "name": "Super Hog Rider",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000099,
+      "name": "Super Hog",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000100,
+      "name": "Super Rider",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000064,
+      "name": "Super Valkyrie",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000066,
+      "name": "Super Witch",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000078,
+      "name": "Big Boy",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000076,
+      "name": "Ice Hound",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000085,
+      "name": "Ice Hound Pup",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000079,
+      "name": "Defensive Ice Hound",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000080,
+      "name": "Super Bowler",
+      "reason": "super_licence_derived_from_ordinary_troop_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000051,
+      "name": "Wall Wrecker",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000052,
+      "name": "Battle Blimp",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000062,
+      "name": "Stone Slammer",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000075,
+      "name": "Siege Barracks",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000087,
+      "name": "Log Launcher",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000091,
+      "name": "Flame Flinger",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000092,
+      "name": "Battle Drill",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000135,
+      "name": "Troop Launcher",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000169,
+      "name": "Longshot",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000170,
+      "name": "Smasher",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000030,
+      "name": "Ice Wizard",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000045,
+      "name": "Battle Ram",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000046,
+      "name": "Battle Ram Barbarian",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000047,
+      "name": "Royal Ghost",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000048,
+      "name": "Pumpkin Barbarian Armored",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000049,
+      "name": "Pumpkin Barbarian Bare",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000050,
+      "name": "Giant Skeleton",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000061,
+      "name": "Skeleton Barrel",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000067,
+      "name": "MECHA",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000072,
+      "name": "Party Wizard",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000094,
+      "name": "Ram Rider",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000101,
+      "name": "Barcher",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000102,
+      "name": "Witch Golem",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000116,
+      "name": "Witch Golem Skeleton",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000117,
+      "name": "Witch Golem Big Boy",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000103,
+      "name": "Hog Wizard",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000104,
+      "name": "Lavaloon",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000108,
+      "name": "Lavaloon Pup",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000118,
+      "name": "COOKIE",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000119,
+      "name": "Firecracker",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000120,
+      "name": "Azure Dragon",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000121,
+      "name": "Barbarian Kicker",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000122,
+      "name": "Giant Thrower",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000125,
+      "name": "Broom Witch",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000126,
+      "name": "Witch Spirit",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000130,
+      "name": "Ice Minion",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000136,
+      "name": "Tax Collector",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000142,
+      "name": "Snake Barrel",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000143,
+      "name": "Snake",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000156,
+      "name": "Giant Giant",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000157,
+      "name": "KANE",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000162,
+      "name": "Reborn KANE",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000158,
+      "name": "Disarmer",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000165,
+      "name": "Defensive Disarmer",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000159,
+      "name": "YEETer",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000163,
+      "name": "Tribal Tag Team",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000164,
+      "name": "Defensive YEETer",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000166,
+      "name": "Defensive Tribal Tag Team",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000167,
+      "name": "Event Meteor Golem",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000168,
+      "name": "Event Meteormite",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000039,
+      "name": "Tutorial Goblin",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000089,
+      "name": "Tutorial Barbarian",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000060,
+      "name": "Golden Dragon",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000090,
+      "name": "MOMMA",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000145,
+      "name": "Mega COOKIE",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "characters"
+    },
+    {
+      "id": 4000088,
+      "name": "Defending Builder",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000096,
+      "name": "Icemite",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000141,
+      "name": "Booger",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000073,
+      "name": "Spell Shielded Skeleton",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000074,
+      "name": "Spell Unshielded Skeleton",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000068,
+      "name": "Spell Bat",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000113,
+      "name": "BouncingFrostmite",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000175,
+      "name": "Totem",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000019,
+      "name": "Trap Skeleton",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000021,
+      "name": "Trap Air Skeleton",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000020,
+      "name": "Trap Minion",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000144,
+      "name": "BK Equipment Snake",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000146,
+      "name": "MP Equipment Henchman",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000128,
+      "name": "GW Equipment Lavaloon",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000129,
+      "name": "GW Equipment Lavaloon Pup",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000093,
+      "name": "Prototype3",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000109,
+      "name": "Ruin Witch",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000111,
+      "name": "Prototype4",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000112,
+      "name": "Prototype5",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000114,
+      "name": "Prototype6",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000115,
+      "name": "Prototype7",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000127,
+      "name": "Ruin Knight",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000131,
+      "name": "Prototype8",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000133,
+      "name": "Prototype9",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000134,
+      "name": "Prototype10",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000137,
+      "name": "Prototype11",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000138,
+      "name": "Prototype12",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000139,
+      "name": "Prototype13",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000140,
+      "name": "Prototype14",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000153,
+      "name": "Prototype15",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000154,
+      "name": "Prototype16",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000155,
+      "name": "Prototype17",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000160,
+      "name": "Unused2",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000161,
+      "name": "Unused3",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000171,
+      "name": "Guardian Eagle",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000172,
+      "name": "Guardian Giga Inferno",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000173,
+      "name": "Guardian Assassins",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000174,
+      "name": "Guardian Reviver",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000176,
+      "name": "Unused4",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000025,
+      "name": "DEPRECATED",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000031,
+      "name": "BB Raged Barbarian",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000032,
+      "name": "BB Sneaky Archer",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000034,
+      "name": "BB Boxer Giant",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000033,
+      "name": "BB Beta Minion",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000035,
+      "name": "BB Bomber",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000041,
+      "name": "BB Baby Dragon",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000037,
+      "name": "BB Cannon Cart",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000042,
+      "name": "BB Night Witch",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000043,
+      "name": "BB Bat",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000105,
+      "name": "BB Enraged Bat",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000038,
+      "name": "BB Drop Ship",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000040,
+      "name": "BB Drop Ship Skeleton",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000036,
+      "name": "BB Power PEKKA",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000070,
+      "name": "BB Hog Glider",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000071,
+      "name": "BB Hog Rider",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000106,
+      "name": "BB Electrofire Wizard",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000107,
+      "name": "BB Zappy",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000044,
+      "name": "BB MovingCannonSecondary",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000181,
+      "name": "Guardian Sniffer",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000182,
+      "name": "Guardian Builder",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000183,
+      "name": "Guardian Logger",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000184,
+      "name": "Guardian Returner",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000186,
+      "name": "Elephant",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000187,
+      "name": "Rider",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000188,
+      "name": "Air Troop Launcher",
+      "reason": "represented_canonical_export_id",
+      "table": "characters"
+    },
+    {
+      "id": 4000189,
+      "name": "UnusedSiegePrototype",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "characters"
+    },
+    {
+      "id": 4000185,
+      "name": "Elephant Rider",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000191,
+      "name": "Undead Wrestler Big Boy",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000192,
+      "name": "Ruin Witch_DEF",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000190,
+      "name": "UndeadWrestler",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 4000193,
+      "name": "Tiny Totem",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "characters"
+    },
+    {
+      "id": 4000194,
+      "name": "Totem Thrower",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "characters"
+    },
+    {
+      "id": 26000000,
+      "name": "Lightning",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000001,
+      "name": "Healing",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000002,
+      "name": "Rage",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000003,
+      "name": "Jump",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000005,
+      "name": "Freeze",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000016,
+      "name": "Clone",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000035,
+      "name": "Invisibility",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000053,
+      "name": "Recall",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000098,
+      "name": "Revive",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000120,
+      "name": "Totem Spell",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000009,
+      "name": "Poison",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000010,
+      "name": "Earthquake",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000011,
+      "name": "Haste",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000017,
+      "name": "Skeleton Spell",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000028,
+      "name": "Bat Spell",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000070,
+      "name": "Overgrowth",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000109,
+      "name": "Ice Block",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000004,
+      "name": "xmas",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000006,
+      "name": "Santas Surprise",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "spells"
+    },
+    {
+      "id": 26000007,
+      "name": "Slow",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000008,
+      "name": "BoostDefences",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000012,
+      "name": "Eternal Tome Aura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000013,
+      "name": "Life Gem Aura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000014,
+      "name": "Eagle Artillery Hit Spell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000015,
+      "name": "MiniGrowth",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000018,
+      "name": "FreezeTrap",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000019,
+      "name": "Lava Launcher Hit Spell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000020,
+      "name": "TroopRage",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000021,
+      "name": "ShrinkTrap",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000022,
+      "name": "Birthday2017",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "spells"
+    },
+    {
+      "id": 26000023,
+      "name": "IceGolemFreeze",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000024,
+      "name": "ElectroDragonDie",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000025,
+      "name": "Tornado Trap",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000026,
+      "name": "TroopHaste",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000027,
+      "name": "ProtoSpell2",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000029,
+      "name": "IceGolemFreeze_DEF",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000030,
+      "name": "Scattershot Hit Spell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000031,
+      "name": "BatRage",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000032,
+      "name": "TH13 Frost",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000033,
+      "name": "Electro Titan Aura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000034,
+      "name": "EliteValkyrieRage",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000036,
+      "name": "IceHoundFreeze",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000037,
+      "name": "TH14 Poison",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000038,
+      "name": "FireSpiritExplosion",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000039,
+      "name": "PhoenixImmortality",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000040,
+      "name": "TroopImmortality",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000041,
+      "name": "AreaStun",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000042,
+      "name": "DrillerSurfacing",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000043,
+      "name": "TH15 Poison",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000044,
+      "name": "Spell Tower Poison",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000045,
+      "name": "SuperHogRiderSummonHog",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000046,
+      "name": "Spell Tower Rage",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000047,
+      "name": "SuperHogRiderSummonRider",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000048,
+      "name": "Spell Tower Invisibility",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000049,
+      "name": "GraveGolemSummonBigBoy",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000050,
+      "name": "HogWizardDamageAura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000051,
+      "name": "Unused1",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000052,
+      "name": "COOKIEAura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000054,
+      "name": "GrandWardenRangeRing",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000055,
+      "name": "PoisonLizardAttack",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000056,
+      "name": "RamRiderDestroyWalls",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000057,
+      "name": "SlowBomb",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000058,
+      "name": "VisualRage",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000059,
+      "name": "Baby Dragon Flaming Sneeze",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000060,
+      "name": "Power PEKKA Overcharge",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000061,
+      "name": "Drop Ship Skeleton Bomb",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000062,
+      "name": "Night Witch Bat Swarm",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000063,
+      "name": "Cannon Cart Mortar Mode Splash",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000064,
+      "name": "Apprentice Aura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000065,
+      "name": "PetJump",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000066,
+      "name": "PetSpeedUp",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000067,
+      "name": "FireSpiritBurn",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000068,
+      "name": "TreantWallDamageAura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000069,
+      "name": "SiegeInvisibility",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000071,
+      "name": "Heroic Torch Aura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000072,
+      "name": "Blizzard",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000073,
+      "name": "BagOfFrostmites",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "spells"
+    },
+    {
+      "id": 26000074,
+      "name": "TroopCatapultSummonTroop",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000075,
+      "name": "LavaloonSpawnPup",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000076,
+      "name": "Firecracker Hit Spell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000077,
+      "name": "Earthquake Boots Spell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000078,
+      "name": "Fireball Hit Spell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000079,
+      "name": "Rage Gem Aura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000080,
+      "name": "QueenFreeze",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000081,
+      "name": "ElectrifiedShield",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000082,
+      "name": "BarbarianKingDestroyWalls",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000083,
+      "name": "Healing Tome Aura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000084,
+      "name": "Yellow Card",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "spells"
+    },
+    {
+      "id": 26000085,
+      "name": "GWPhoenixStickSpell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000086,
+      "name": "BattleDruidHeal",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000087,
+      "name": "Electro Boots Aura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000088,
+      "name": "GWLavaloonSpawnPup",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000089,
+      "name": "IceMinionFreeze",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000090,
+      "name": "Commander Aura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000091,
+      "name": "TroopCatapultSummonTroopNew",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000092,
+      "name": "TorchThrowerB",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000093,
+      "name": "Destroyer",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000094,
+      "name": "Debris Explosion 1",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000095,
+      "name": "Debris Explosion 2",
+      "reason": "hall_scaled_entity_not_independent_upgrade",
+      "table": "spells"
+    },
+    {
+      "id": 26000096,
+      "name": "FireSpiritBurn_DEF",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000097,
+      "name": "Resurrect",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000099,
+      "name": "TH17WeaponAreaDamage",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000100,
+      "name": "BarbKingEquipSpawn",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000101,
+      "name": "MassDestruction",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000102,
+      "name": "MinionGiantPoison",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000103,
+      "name": "Unused2",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000104,
+      "name": "Unused3",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000105,
+      "name": "April25_TBRM_Aura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000106,
+      "name": "April25_TBRM_DeathSpawn",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000107,
+      "name": "April25_RRAltProjectile_Spawn",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000108,
+      "name": "April25_RRAltProjectile_Spawn_DEF",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000110,
+      "name": "MPMeteorStaffSpell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000111,
+      "name": "MeteorGolemImpactSpell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000112,
+      "name": "TH18EventMeteorDeathDamage",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000113,
+      "name": "SmasherRageArea",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000114,
+      "name": "SlowdownTowerSlowness",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000115,
+      "name": "GuardianRage",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000116,
+      "name": "GuardianReviveSpell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000117,
+      "name": "SeasonalDefenseHeroBoosterRageAura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000118,
+      "name": "SeasonalDefenseHeroBoosterHealthBoostAura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000119,
+      "name": "Debris Explosion 3",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000121,
+      "name": "TotemSummon",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000122,
+      "name": "PhoenixSpell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000123,
+      "name": "AngrySpell",
+      "reason": "represented_canonical_export_id",
+      "table": "spells"
+    },
+    {
+      "id": 26000124,
+      "name": "Unused4",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000125,
+      "name": "Unused5",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000126,
+      "name": "Clashmas25FireArea",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000127,
+      "name": "LNY26HealingArea",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000128,
+      "name": "LNY26DeathDamage",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000129,
+      "name": "Lava Launcher Hit Spell_Seasonal_Defense",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000130,
+      "name": "Spell Tower Earthquake",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000131,
+      "name": "DragonDukeDashAura",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000132,
+      "name": "DragonDukeRingOfFire",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000133,
+      "name": "DragonDukeFireBlast",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000134,
+      "name": "DragonCrownExplosion",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000135,
+      "name": "DDBlastSpell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000136,
+      "name": "DragonDukeFireBlastMini",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000137,
+      "name": "GuardianBuilderRageSpell",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000138,
+      "name": "ElephantRiderSummonElephant",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000139,
+      "name": "ElephantRiderSummonRider",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000141,
+      "name": "AirTroopSummon",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000142,
+      "name": "CakeThrowerExplosion",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000140,
+      "name": "UndeadWrestlerDeathSpawn",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000143,
+      "name": "TinyTotemImpact",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000144,
+      "name": "TinyTotemSummon",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000145,
+      "name": "CakeThrowerExplosion2",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000146,
+      "name": "CakeThrowerExplosion3",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 26000147,
+      "name": "CakeThrowerExplosion4",
+      "reason": "disabled_production_or_secondary_combat_entity",
+      "table": "spells"
+    },
+    {
+      "id": 12000000,
+      "name": "Bomb",
+      "reason": "represented_canonical_export_id",
+      "table": "traps"
+    },
+    {
+      "id": 12000001,
+      "name": "Spring Trap",
+      "reason": "represented_canonical_export_id",
+      "table": "traps"
+    },
+    {
+      "id": 12000005,
+      "name": "Air Bomb",
+      "reason": "represented_canonical_export_id",
+      "table": "traps"
+    },
+    {
+      "id": 12000002,
+      "name": "Giant Bomb",
+      "reason": "represented_canonical_export_id",
+      "table": "traps"
+    },
+    {
+      "id": 12000006,
+      "name": "Seeking Air Mine",
+      "reason": "represented_canonical_export_id",
+      "table": "traps"
+    },
+    {
+      "id": 12000008,
+      "name": "Skeleton Trap",
+      "reason": "represented_canonical_export_id",
+      "table": "traps"
+    },
+    {
+      "id": 12000016,
+      "name": "Tornado Trap",
+      "reason": "represented_canonical_export_id",
+      "table": "traps"
+    },
+    {
+      "id": 12000020,
+      "name": "Giga Bomb",
+      "reason": "represented_canonical_export_id",
+      "table": "traps"
+    },
+    {
+      "id": 12000003,
+      "name": "Halloweenbomb",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "traps"
+    },
+    {
+      "id": 12000004,
+      "name": "Slowbomb",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "traps"
+    },
+    {
+      "id": 12000007,
+      "name": "SantaTrap",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "traps"
+    },
+    {
+      "id": 12000009,
+      "name": "FreezeBomb",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "traps"
+    },
+    {
+      "id": 12000012,
+      "name": "AirTrap2",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "traps"
+    },
+    {
+      "id": 12000015,
+      "name": "ShrinkTrap",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "traps"
+    },
+    {
+      "id": 12000017,
+      "name": "ShrinkTrap_SinglePlayer",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "traps"
+    },
+    {
+      "id": 12000018,
+      "name": "FreezeTrap_SinglePlayer",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "traps"
+    },
+    {
+      "id": 12000019,
+      "name": "Ghost Trap",
+      "reason": "reviewed_non_upgradeable_campaign_event_or_prototype",
+      "table": "traps"
+    },
+    {
+      "id": 12000011,
+      "name": "BB Push Trap",
+      "reason": "represented_canonical_export_id",
+      "table": "traps"
+    },
+    {
+      "id": 12000013,
+      "name": "BB Mine",
+      "reason": "represented_canonical_export_id",
+      "table": "traps"
+    },
+    {
+      "id": 12000010,
+      "name": "BB Spring Trap",
+      "reason": "represented_canonical_export_id",
+      "table": "traps"
+    },
+    {
+      "id": 12000014,
+      "name": "BB Mega Mine",
+      "reason": "represented_canonical_export_id",
+      "table": "traps"
+    },
+    {
+      "id": 28000000,
+      "name": "Barbarian King",
+      "reason": "represented_canonical_export_id",
+      "table": "heroes"
+    },
+    {
+      "id": 28000001,
+      "name": "Archer Queen",
+      "reason": "represented_canonical_export_id",
+      "table": "heroes"
+    },
+    {
+      "id": 28000002,
+      "name": "Grand Warden",
+      "reason": "represented_canonical_export_id",
+      "table": "heroes"
+    },
+    {
+      "id": 28000003,
+      "name": "BB Battle Machine",
+      "reason": "represented_canonical_export_id",
+      "table": "heroes"
+    },
+    {
+      "id": 28000004,
+      "name": "Royal Champion",
+      "reason": "represented_canonical_export_id",
+      "table": "heroes"
+    },
+    {
+      "id": 28000005,
+      "name": "BB Battle Copter",
+      "reason": "represented_canonical_export_id",
+      "table": "heroes"
+    },
+    {
+      "id": 28000006,
+      "name": "Minion Prince",
+      "reason": "represented_canonical_export_id",
+      "table": "heroes"
+    },
+    {
+      "id": 28000007,
+      "name": "Dragon Duke",
+      "reason": "represented_canonical_export_id",
+      "table": "heroes"
+    },
+    {
+      "id": 73000000,
+      "name": "LASSI",
+      "reason": "represented_canonical_export_id",
+      "table": "pets"
+    },
+    {
+      "id": 73000001,
+      "name": "Mighty Yak",
+      "reason": "represented_canonical_export_id",
+      "table": "pets"
+    },
+    {
+      "id": 73000002,
+      "name": "Electro Owl",
+      "reason": "represented_canonical_export_id",
+      "table": "pets"
+    },
+    {
+      "id": 73000003,
+      "name": "Unicorn",
+      "reason": "represented_canonical_export_id",
+      "table": "pets"
+    },
+    {
+      "id": 73000004,
+      "name": "Phoenix",
+      "reason": "represented_canonical_export_id",
+      "table": "pets"
+    },
+    {
+      "id": null,
+      "name": "Phoenix Egg",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "pets"
+    },
+    {
+      "id": null,
+      "name": "Stork",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "pets"
+    },
+    {
+      "id": 73000007,
+      "name": "Poison Lizard",
+      "reason": "represented_canonical_export_id",
+      "table": "pets"
+    },
+    {
+      "id": 73000008,
+      "name": "Diggy",
+      "reason": "represented_canonical_export_id",
+      "table": "pets"
+    },
+    {
+      "id": 73000009,
+      "name": "Frosty",
+      "reason": "represented_canonical_export_id",
+      "table": "pets"
+    },
+    {
+      "id": 73000010,
+      "name": "Spirit Fox",
+      "reason": "represented_canonical_export_id",
+      "table": "pets"
+    },
+    {
+      "id": 73000011,
+      "name": "Angry Jelly",
+      "reason": "represented_canonical_export_id",
+      "table": "pets"
+    },
+    {
+      "id": null,
+      "name": "JumpAuraPet",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "pets"
+    },
+    {
+      "id": null,
+      "name": "SpeedupPet",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "pets"
+    },
+    {
+      "id": null,
+      "name": "Turtle",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "pets"
+    },
+    {
+      "id": null,
+      "name": "AirSplitPetSpawnRemoved",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "pets"
+    },
+    {
+      "id": 73000016,
+      "name": "Sneezy",
+      "reason": "represented_canonical_export_id",
+      "table": "pets"
+    },
+    {
+      "id": 73000017,
+      "name": "Crow",
+      "reason": "represented_canonical_export_id",
+      "table": "pets"
+    },
+    {
+      "id": 107000000,
+      "name": "InfernoArtillery",
+      "reason": "represented_canonical_export_id",
+      "table": "guardians"
+    },
+    {
+      "id": 107000001,
+      "name": "MeleeAreaaaa",
+      "reason": "represented_canonical_export_id",
+      "table": "guardians"
+    },
+    {
+      "id": null,
+      "name": "Eagle",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "guardians"
+    },
+    {
+      "id": null,
+      "name": "GigaInferno",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "guardians"
+    },
+    {
+      "id": null,
+      "name": "Assassins",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "guardians"
+    },
+    {
+      "id": null,
+      "name": "Reviver",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "guardians"
+    },
+    {
+      "id": null,
+      "name": "Sniffer",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "guardians"
+    },
+    {
+      "id": null,
+      "name": "Builder",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "guardians"
+    },
+    {
+      "id": 107000008,
+      "name": "Logger",
+      "reason": "represented_canonical_export_id",
+      "table": "guardians"
+    },
+    {
+      "id": null,
+      "name": "Returner",
+      "reason": "explicit_deprecated_or_secondary_companion",
+      "table": "guardians"
+    }
+  ],
+  "limits": [
+    "No cost/ETA approval or calculations",
+    "Pinned source, not an everlasting latest-patch claim",
+    "Seasonal phase uncertainty remains separate from permanent full",
+    "Unknown IDs or missing/conflicting data are not full"
+  ],
+  "publisher_manifest": {
+    "commit": "c6967314d7281bb87c362993e2635e58cd77b351",
+    "feed_headers": {
+      "etag": "W/\"901b8b38746cda87f18a5d61a0a7a084\"",
+      "last-modified": "Mon, 28 Sep 2026 02:16:39 GMT"
+    },
+    "feed_url": "https://assets.clashk.ing/static_data.json",
+    "files": {
+      "data/builder/army-buildings/army-camp.json": {
+        "sha256": "27ab33c937e908ea879e2349003f6b276ae6df3b02c0b0ac15998807d149a7d9",
+        "size": 2771
+      },
+      "data/builder/army-buildings/battle-copter-altar.json": {
+        "sha256": "3996761fbe8ae00eb8602043eb0feb707620cafbe719a6a3b6a920ad5597fdad",
+        "size": 1497
+      },
+      "data/builder/army-buildings/battle-machine-altar.json": {
+        "sha256": "9c048fe5a803fd374c847bfc600a84d8d2421c4cf1fcce2d521bf35e00939971",
+        "size": 1454
+      },
+      "data/builder/army-buildings/builder-barracks.json": {
+        "sha256": "ec2ef6c1cee2deed4de0d5cb91add7e137084f06c2967642dd794bf5279ba6be",
+        "size": 6309
+      },
+      "data/builder/army-buildings/healing-hut.json": {
+        "sha256": "9ec542190bb56285b551a1a9c82a1b981930fbc3c92e8a3b94cdde5ffcba2521",
+        "size": 3566
+      },
+      "data/builder/army-buildings/reinforcement-camp.json": {
+        "sha256": "515f51477ba590faa03486a41dba971b920a68050c77abc26778d04e2bd64671",
+        "size": 1644
+      },
+      "data/builder/army-buildings/star-laboratory.json": {
+        "sha256": "7e9cf47bdf751df26fd584a7bb4193dd895a522d5c463854790ac9ea7befffb0",
+        "size": 5291
+      },
+      "data/builder/builder-hall/builder-hall.json": {
+        "sha256": "2a8a1d66aa6ab0aad9d46ff7480cbcfbe79ef95677089bbd92f9083d7ec64a82",
+        "size": 4270
+      },
+      "data/builder/defenses/air-bombs.json": {
+        "sha256": "acc1fd2a27dec21f01b7c0cfd99d13d5a387cbf4e4635001f1558f26599387e0",
+        "size": 5940
+      },
+      "data/builder/defenses/archer-tower.json": {
+        "sha256": "2332d8d4a2aa89849d610ac06e5e7e14490176febc1a50f7b7f56c3bff7d36ff",
+        "size": 6662
+      },
+      "data/builder/defenses/cannon.json": {
+        "sha256": "5e60d3f88e13036eeada512cdadcdbce2a28859267a6262cce7d537c4d65b1a2",
+        "size": 5994
+      },
+      "data/builder/defenses/crusher.json": {
+        "sha256": "133bbcd8ebfe80b34df81eb1ffaf5156ffe80aa73955c0ade54bf654b3e2ff5f",
+        "size": 5949
+      },
+      "data/builder/defenses/double-cannon.json": {
+        "sha256": "62b2b7771bebf83eade86c012495e02d25e6e2d3ce4f073f744942b950047373",
+        "size": 6068
+      },
+      "data/builder/defenses/firecrackers.json": {
+        "sha256": "00cc5fe8ea009d5dc0c77d27e6b29a36aa0a378a1b124aed059453f72f9eb34b",
+        "size": 5964
+      },
+      "data/builder/defenses/giant-cannon.json": {
+        "sha256": "b0845a6b15c5ce88c6bb54e90b2f380ace53a79b655bc54c03623e6e15330a1a",
+        "size": 5764
+      },
+      "data/builder/defenses/guard-post.json": {
+        "sha256": "f46e712f1674fcb931896ec2e4a58e7fd8ef8f59c7799900073d528557272db4",
+        "size": 5634
+      },
+      "data/builder/defenses/hidden-tesla.json": {
+        "sha256": "70ea7fe01c4e782fde63b1d18155ed47252e1eebe77757cbb99f1bcec36f061a",
+        "size": 5971
+      },
+      "data/builder/defenses/lava-launcher.json": {
+        "sha256": "13d3cdd73b1e150d89ed7ee525a0eb992742c2b33ef30503e08db42536afbb16",
+        "size": 6726
+      },
+      "data/builder/defenses/mega-tesla.json": {
+        "sha256": "55f4c8efea61ee944e604e6f8deeef4c6f4cb1a00dcbe09e2f765cb95cd71ea0",
+        "size": 5706
+      },
+      "data/builder/defenses/multi-mortar.json": {
+        "sha256": "8f450cc27577e82c8761e68b9b4246932562c60c734bba2e05c2ab1466a0b103",
+        "size": 6525
+      },
+      "data/builder/defenses/ottos-outpost.json": {
+        "sha256": "f969141906a806057c6489e3e62d424365c418ed3bf16871aec6e32bc1362c32",
+        "size": 5526
+      },
+      "data/builder/defenses/roaster.json": {
+        "sha256": "ad8828c52e49bf3da5ddcfb151e3fdbac96a684d6ee3982fed4803cfd89db2fb",
+        "size": 5803
+      },
+      "data/builder/defenses/x-bow.json": {
+        "sha256": "ed820260c13b070b894f2840f2cb222a8204b29e8cf1d40c88c3eabd5fcf8f98",
+        "size": 3008
+      },
+      "data/builder/heroes/battle-copter.json": {
+        "sha256": "0e6aac40f0fd9ff4a261b1ce52d1fe1915105b215266dc00c21ee77266e817df",
+        "size": 11112
+      },
+      "data/builder/heroes/battle-machine.json": {
+        "sha256": "bbc7e3ce244a0b6787a4d1e99194917f0783940291ec156bd1f5110fbaf905af",
+        "size": 18389
+      },
+      "data/builder/leagues/builder-base-leagues.json": {
+        "sha256": "50ceb6ce0b2ba27ba9757a5e99aefb3df8aa804b0ca914b580046b3e24a5cf92",
+        "size": 28574
+      },
+      "data/builder/other/clock-tower.json": {
+        "sha256": "87e4af732f251f0b34edf03fd29de8dcda90494671b766cf98e0ddbc334d8a93",
+        "size": 5478
+      },
+      "data/builder/resource-buildings/bob-control.json": {
+        "sha256": "2cdecf37de4c55eb9e5f80da313b8019b7c55ceb0ef1132868c44a157f392a7f",
+        "size": 3024
+      },
+      "data/builder/resource-buildings/elixir-collector.json": {
+        "sha256": "015a058832b80a8ac834768c9582cb09053abbb6974c643091395ce532a91a01",
+        "size": 5568
+      },
+      "data/builder/resource-buildings/elixir-storage.json": {
+        "sha256": "535f858ef3fce5a42d3a0b22805d98f97667009215c621d12a6f42e326d021dd",
+        "size": 5270
+      },
+      "data/builder/resource-buildings/gem-mine.json": {
+        "sha256": "7b23f136289ebdad29de04bbb2fb922e9f88b214640529b517c92ba84a27d7b1",
+        "size": 5443
+      },
+      "data/builder/resource-buildings/gold-mine.json": {
+        "sha256": "95570b68a61a2a043fadeab432077fd954520a5d5c6c6ac524d8f1893213ffe8",
+        "size": 5467
+      },
+      "data/builder/resource-buildings/gold-storage.json": {
+        "sha256": "71b34993911619dd62f425fba2c7927daa73cbc26c8bb8cff85825e3d1d88c7f",
+        "size": 5293
+      },
+      "data/builder/traps/mega-mine.json": {
+        "sha256": "bc10b89ae13d7653fdbebaf271e873e9886778280ff44ef0e950b90330bc47ef",
+        "size": 5420
+      },
+      "data/builder/traps/mine.json": {
+        "sha256": "7d3365822bc950bbbf70b32b1ddc700cf59725a50b80bb8ad45335d17fcacf6b",
+        "size": 5325
+      },
+      "data/builder/traps/push-trap.json": {
+        "sha256": "20a88fdaaccd02ee37615f0da826837098d7c72ec5cbef4a2c2204b9716d5a79",
+        "size": 4851
+      },
+      "data/builder/traps/spring-trap.json": {
+        "sha256": "360855857a1f18256811fc718e38ab9d14583061c88584a8f81ecf7776126142",
+        "size": 3078
+      },
+      "data/builder/troops/baby-dragon.json": {
+        "sha256": "7728807727a1b443d4a8ca382bfc494bc089279fd9ced966b26e6cba34b98e20",
+        "size": 9363
+      },
+      "data/builder/troops/beta-minion.json": {
+        "sha256": "249c570c4978c26d28b00eb0055f3a257bb17fedee224e1f3d5cfc5e74a31779",
+        "size": 9715
+      },
+      "data/builder/troops/bomber.json": {
+        "sha256": "ca4ea6a8552e23fc1c2b603df0ed01d03478e582b9c904bcd8cba2d9961ff253",
+        "size": 9374
+      },
+      "data/builder/troops/boxer-giant.json": {
+        "sha256": "4abb8dd6d47fb7615a46803f3f16859bbae11a7af3a06ddb215c8fbe5e7e1a95",
+        "size": 9919
+      },
+      "data/builder/troops/cannon-cart.json": {
+        "sha256": "d58c1ef252ac37c0dcd4ec8e8fb337378674efb06bca52723ca18f92222e4c7f",
+        "size": 8855
+      },
+      "data/builder/troops/drop-ship.json": {
+        "sha256": "97b661675e23b414c2e0eed89b739e01b2632a5d9b54ab6441235b3ce462688f",
+        "size": 5585
+      },
+      "data/builder/troops/electrofire-wizard.json": {
+        "sha256": "51b627180e3b32b6ffb2f574242ea7099b5fc6d27748bcd787b71889cea6c15c",
+        "size": 3364
+      },
+      "data/builder/troops/hog-glider.json": {
+        "sha256": "4589574e3689d5341b5a9389bbd47d2ab2ac8f9f6e007afc4b70876451371568",
+        "size": 3298
+      },
+      "data/builder/troops/night-witch.json": {
+        "sha256": "4ea6eea5d150ed3b5b272a3e9b375b0040f122c9f913f368cfa28874115c6fe5",
+        "size": 7202
+      },
+      "data/builder/troops/power-pekka.json": {
+        "sha256": "fe7f234c0d069983fcea7c57db4223d452313588c1ddcb7889de5a61fd276269",
+        "size": 4383
+      },
+      "data/builder/troops/raged-barbarian.json": {
+        "sha256": "4fb1b705b110cd42c9e4d32d24b4c9fb4ca18d709fdf802a34536e2f35ccf1a0",
+        "size": 10298
+      },
+      "data/builder/troops/sneaky-archer.json": {
+        "sha256": "6327f44695231e3537ffccd2b967f47b0086932e69539b19831f6ccf9330d385",
+        "size": 10209
+      },
+      "data/builder/walls/wall.json": {
+        "sha256": "60c01d2757ca3b011f783df84af9784b32f9c0b8a0e8e2b93893f769bae511f3",
+        "size": 4988
+      },
+      "data/home/army-buildings/army-camp.json": {
+        "sha256": "8439d790ac5ca0f6c5f94fab9c049eb74ca12e0ebf86e5fbcff32058bb33a1d9",
+        "size": 7091
+      },
+      "data/home/army-buildings/barracks.json": {
+        "sha256": "01983a6ed8aa052dbc6c6f8271e9735939d106599f53ce05912897cd14469126",
+        "size": 9336
+      },
+      "data/home/army-buildings/blacksmith.json": {
+        "sha256": "03c9db08e8ed3cf4b6a5b979fee632acf0f8ea42e910508c843072b225c48c54",
+        "size": 7629
+      },
+      "data/home/army-buildings/dark-barracks.json": {
+        "sha256": "9b1b67969ae9c7ca6c531c49e0abf70d7d5c8d76f65dd04e1595bbd36d6d6788",
+        "size": 6902
+      },
+      "data/home/army-buildings/dark-spell-factory.json": {
+        "sha256": "c1465adf3728fc807334af45c57e5f24355a7a6dc4139e9437ee77de0ea09647",
+        "size": 5161
+      },
+      "data/home/army-buildings/hero-banner.json": {
+        "sha256": "d3f319cd00790e84beda4d37a18bc2ec6bb08df35de99f3df5c72ccb82d09150",
+        "size": 1541
+      },
+      "data/home/army-buildings/hero-hall.json": {
+        "sha256": "56ac161e2d35866f3e5a5bceefa539657735888ab9a35563361c1ac22946130d",
+        "size": 9467
+      },
+      "data/home/army-buildings/laboratory.json": {
+        "sha256": "309eba2cb128709830df6703a0c58893e1a5b059d0ffc327b78c4f0e786896a2",
+        "size": 7628
+      },
+      "data/home/army-buildings/pet-house.json": {
+        "sha256": "0cfd082636caedfa41c3050c4121240938853cefd1525c6f36c9203c766244f4",
+        "size": 6432
+      },
+      "data/home/army-buildings/spell-factory.json": {
+        "sha256": "fca0f69421b681b6c7970451efb1d471ae699f112b83f926d10c08197cbb6498",
+        "size": 5609
+      },
+      "data/home/army-buildings/workshop.json": {
+        "sha256": "9f1f222bd718fdf7a04cfa71521900f93c0b10b4ff86b14d4705bcfbf8a154a7",
+        "size": 5521
+      },
+      "data/home/crafted-defenses/air-bombs.json": {
+        "sha256": "f818d09506e25c818863fff384807bde4048e7bea73cc9576b9d13f409474ea4",
+        "size": 12268
+      },
+      "data/home/crafted-defenses/bomb-hive.json": {
+        "sha256": "cfac1854191e19dc46f84c547d70b0df6b7f7a90975c5bac7c8c9d6c7ded495a",
+        "size": 9457
+      },
+      "data/home/crafted-defenses/cake-a-pult.json": {
+        "sha256": "94613836e343c368d837da4fa771130c7ce85ace166508937490b15ff9422042",
+        "size": 11629
+      },
+      "data/home/crafted-defenses/crusher-mortar.json": {
+        "sha256": "c0e267566bbcc91d95b4717a7b34c97e59b01b88f2b950d181b9018934e48b08",
+        "size": 9587
+      },
+      "data/home/crafted-defenses/flame-spinner.json": {
+        "sha256": "f3a09b2ee3d21032ffc90aa61c24bcfd95c499f284cfd4d9369687d3e656a49c",
+        "size": 9539
+      },
+      "data/home/crafted-defenses/hero-bell.json": {
+        "sha256": "6557fcf806c93eb10247268bc781c7529311bb7e9acc6088d90db5e5c7d90837",
+        "size": 9516
+      },
+      "data/home/crafted-defenses/hero-hunter.json": {
+        "sha256": "496aca64ed1e05374087f6308c51633fd358369aacb1d6646ddd4f05d7f91409",
+        "size": 12612
+      },
+      "data/home/crafted-defenses/hook-tower.json": {
+        "sha256": "ab3638d552678e4d905116029462d53b4028b55f93cbde7b7dbaed0c4501d4f9",
+        "size": 9549
+      },
+      "data/home/crafted-defenses/hot-candle.json": {
+        "sha256": "70c464975978b42be4c238d3aa7b1e9003bebcb92c2999e1009e2a3788fa403a",
+        "size": 13937
+      },
+      "data/home/crafted-defenses/lava-launcher.json": {
+        "sha256": "ed852a1e84fc13fcfff62640382adf4b81bbb2c3b806e2e24a10f3ee9895cc8f",
+        "size": 11964
+      },
+      "data/home/crafted-defenses/light-beam.json": {
+        "sha256": "11544fd6ee4e2e8db5416db39bb082539bce7f74ecf3bb1e085878e04e4affd7",
+        "size": 9513
+      },
+      "data/home/crafted-defenses/roaster.json": {
+        "sha256": "c87fc6291473f79ca5566d981d5bd0bb15f4c205d3ca7d4858f056a199a97160",
+        "size": 12174
+      },
+      "data/home/defenses/air-defense.json": {
+        "sha256": "47d79b27abfeb9a41a744af732c5a042c3236d43ea6dd71dc4c7dd184cb4a966",
+        "size": 10228
+      },
+      "data/home/defenses/air-sweeper.json": {
+        "sha256": "02eb2b4a724df714df5b41f02a476d0444f6e16d6ab52cd0261c1e1fc8bbb5f6",
+        "size": 4507
+      },
+      "data/home/defenses/archer-tower.json": {
+        "sha256": "1ad5f8e83cf9f7ed515bd79927ba0202359c79c5ce5e6cb72a8e5f18856eaaf8",
+        "size": 15681
+      },
+      "data/home/defenses/bomb-tower.json": {
+        "sha256": "7d863a85ffab3c3d12ffe0081aee094df4ee91592612b0e7b9727e53ee946c6c",
+        "size": 8866
+      },
+      "data/home/defenses/builders-hut.json": {
+        "sha256": "3310a065ca65f4193eee944f10be84da1e30c5c02bc25661245293987980f6cf",
+        "size": 8482
+      },
+      "data/home/defenses/cannon.json": {
+        "sha256": "a2411a77327f18ad30018b5384e34ee6c03b7a8f0e3429381f69de1cd0919aa7",
+        "size": 16191
+      },
+      "data/home/defenses/crafting-station.json": {
+        "sha256": "ebb4a9da4aa0b7544146abc893acf93baf364903548ecfce895749b34c13066d",
+        "size": 913
+      },
+      "data/home/defenses/eagle-artillery.json": {
+        "sha256": "5951e44f6930573ca8397c2fc3a14dc04a33a0c19cc22848704ddd4b7ffb478a",
+        "size": 6014
+      },
+      "data/home/defenses/firespitter.json": {
+        "sha256": "618e272a8e964cd777963733fc313e19c8f5ccc30b1d43978eca47830d24f8c4",
+        "size": 3255
+      },
+      "data/home/defenses/hidden-tesla.json": {
+        "sha256": "a1e8f78c2800b45e4cf795cf6718e350070b7474a5350907675f7d1affa99f4a",
+        "size": 10668
+      },
+      "data/home/defenses/inferno-tower.json": {
+        "sha256": "8e541fe624f16e143f0c9152b5358075e1f832264c05cf12045e99be0f3992c5",
+        "size": 14789
+      },
+      "data/home/defenses/monolith.json": {
+        "sha256": "abd9ce5602a5a409a0239e307be285218693b7e10ac8effbcee58213840c18a2",
+        "size": 4642
+      },
+      "data/home/defenses/mortar.json": {
+        "sha256": "a2db6c2b922a74cd0729a5555f18c7d1a49377673428fdb827fa275a37e87985",
+        "size": 14517
+      },
+      "data/home/defenses/multi-archer-tower.json": {
+        "sha256": "bc1d3ad07f7461e10b565b3240c8b9a0b4adfd520fb647eab98381b58ebb4643",
+        "size": 3718
+      },
+      "data/home/defenses/multi-gear-tower.json": {
+        "sha256": "d0633351fe974176d57567fb13fa1c347c6aa0b9864d69c0f154b07f50046d1b",
+        "size": 4250
+      },
+      "data/home/defenses/revenge-tower.json": {
+        "sha256": "5044ff5a8dd76a96d3ff3d3fd3184957e2ebd48ca397a9752f9000e5228e2264",
+        "size": 5129
+      },
+      "data/home/defenses/ricochet-cannon.json": {
+        "sha256": "fd4c0983aab3f7ffe0af77bea90e84dc936f5e00f5d522fdd5a46fb73f8a833d",
+        "size": 3984
+      },
+      "data/home/defenses/scattershot.json": {
+        "sha256": "42c85ce18c5558d8412eca95b3de144efe760911966ed34df540fa2c7f6ca154",
+        "size": 7027
+      },
+      "data/home/defenses/spell-tower.json": {
+        "sha256": "f36bf54d3c131f1d40de47009668a010df0ee2deb5e985344278ddf20ea2ef62",
+        "size": 3608
+      },
+      "data/home/defenses/super-wizard-tower.json": {
+        "sha256": "04974cac945eeaf41c19e337ce54fd3d7a08ba918caa25cb7561dc0baffb0c40",
+        "size": 2792
+      },
+      "data/home/defenses/wizard-tower.json": {
+        "sha256": "46198244e1a42c99b8e2278e09e43f1075345242e24586ed628304d662eb27e3",
+        "size": 9672
+      },
+      "data/home/defenses/x-bow.json": {
+        "sha256": "e62d38637075397fc7cf59c949ec2305d1c91ee457de8e7882cd4e673cf854f7",
+        "size": 12537
+      },
+      "data/home/guardians/logger.json": {
+        "sha256": "eee95f0c8a9d6204a5db0d592f83a6d8c8d53a407ab918f017a4797b2b5ef855",
+        "size": 3361
+      },
+      "data/home/guardians/longshot.json": {
+        "sha256": "3bb0b514876a43a8ed9c33c13506bace04515ecd4c4c56de6b1788dda76dd6ce",
+        "size": 3287
+      },
+      "data/home/guardians/smasher.json": {
+        "sha256": "a07996a3c1ca73cad94f81ecc3f437a9efe7001851c6b4e1753ca97ff2f0cae5",
+        "size": 3223
+      },
+      "data/home/heroes/archer-queen.json": {
+        "sha256": "2defebf11198bd478d3373d37b9497d98da8744b3eb3cf6c1096368ce3b3c714",
+        "size": 40741
+      },
+      "data/home/heroes/barbarian-king.json": {
+        "sha256": "4b46cae39a0857d9d2dadea68a5db7e0342d6bb3925857bb1ac9251e358f7c3b",
+        "size": 40760
+      },
+      "data/home/heroes/dragon-duke.json": {
+        "sha256": "2542cd852a57230021e9120eb410be02e95317c709310036d79cbfce18ceec85",
+        "size": 9906
+      },
+      "data/home/heroes/grand-warden.json": {
+        "sha256": "279e827468f818269e3fedf60ad161d6a4562f4d5c232074cf19aa2c668d8ced",
+        "size": 31300
+      },
+      "data/home/heroes/minion-prince.json": {
+        "sha256": "dcf18479942c4029c04562c1418575a892cc97ca5080471cc273e2d4bd9aade3",
+        "size": 35285
+      },
+      "data/home/heroes/royal-champion.json": {
+        "sha256": "eba5e535e1b3f8dbb0d154e2fd59b5f490d8ab47e80c59abc6849d48ffffbc8e",
+        "size": 20661
+      },
+      "data/home/other/bobs-hut.json": {
+        "sha256": "d394c6bcca0bb5e5630e6faf29dc2070df6cb522a0621c47f26c8bee189a18de",
+        "size": 1692
+      },
+      "data/home/other/helper-hut.json": {
+        "sha256": "f27ca46d46da29b71f88aaa187cc83738c20fe3c22c5b9b8413b357d366f632b",
+        "size": 1640
+      },
+      "data/home/other/helpers/alchemist.json": {
+        "sha256": "8d92c40485ad44c8c08d13bd9287f8f6b435494d2dcc575fd54da18c5bd8879d",
+        "size": 1698
+      },
+      "data/home/other/helpers/builders-apprentice.json": {
+        "sha256": "c90b9109ed09bc1d1ba3bd9e9cc90b09fba6aa2714c408673863eaa1779a0ff6",
+        "size": 1190
+      },
+      "data/home/other/helpers/lab-assistant.json": {
+        "sha256": "7987096ddf374c21b03fa149c953ff52de377af7be7a571021f01fc3173b006a",
+        "size": 1599
+      },
+      "data/home/other/helpers/prospector.json": {
+        "sha256": "b8c587a25bf6ab166bee4bf23ad4c1745a0c0bbf318aa2ef78d68960832de306",
+        "size": 514
+      },
+      "data/home/pets/angry-jelly.json": {
+        "sha256": "7b8c80554a5565b415d4974c98ba38623d39f27667856802e328cfd3e97ee9cd",
+        "size": 4651
+      },
+      "data/home/pets/diggy.json": {
+        "sha256": "44e9c560bea6a3be059a91cdf3974d39b7e007a434eed325914ad24a08bf6ad6",
+        "size": 6580
+      },
+      "data/home/pets/electro-owl.json": {
+        "sha256": "8f4563df3ab4f0e8cd49103a1f1836c3b2df982b13ea03e0ce081a022f042fa3",
+        "size": 6131
+      },
+      "data/home/pets/frosty.json": {
+        "sha256": "39a54f8ee2b8d7d45800beff1a7ece5c996bd925e3f7761039a903cb265d7bdb",
+        "size": 7055
+      },
+      "data/home/pets/greedy-raven.json": {
+        "sha256": "bb13ae4889103d9ded9c7b160487293d7c185aad9a711c6f8d50d8641839b00f",
+        "size": 4687
+      },
+      "data/home/pets/lassi.json": {
+        "sha256": "f39fce1c06ad8ae15ecb1b699c58d92f4daa45e2cde25408f558e19e3805eee5",
+        "size": 6102
+      },
+      "data/home/pets/mighty-yak.json": {
+        "sha256": "e7f156e1da41015363e32730563bf349d9c9bfded0035bd5078e9c49071b10d1",
+        "size": 6648
+      },
+      "data/home/pets/phoenix.json": {
+        "sha256": "171792bfcde44671aa930c30d022c09f488c99b6cb6f7675cf33b5d3cc643f82",
+        "size": 4678
+      },
+      "data/home/pets/poison-lizard.json": {
+        "sha256": "a13528e1d46729694890e7e114460785090571f2287f2e15463bbd807a9d4378",
+        "size": 7830
+      },
+      "data/home/pets/sneezy.json": {
+        "sha256": "f9c009c22a7b8414a04abfb9cdfd44428c7b44bb8f1492a17da031765794c5a6",
+        "size": 4360
+      },
+      "data/home/pets/spirit-fox.json": {
+        "sha256": "498e774ff4534f08c38a6a343074819acc2dffc1eef6324c9e5d8430b5d8a625",
+        "size": 4689
+      },
+      "data/home/pets/unicorn.json": {
+        "sha256": "606994539710b920ab825017080a0baeb062e638f8331344354cc47adb6f49a7",
+        "size": 6122
+      },
+      "data/home/resource-buildings/clan-castle.json": {
+        "sha256": "a1995805f4efdf12c7bbbc0e2594df767b2acaf9ca5db283573323104add28bf",
+        "size": 8414
+      },
+      "data/home/resource-buildings/dark-elixir-drill.json": {
+        "sha256": "3a640f4d25982eadd7dac0564b1093a07784224131b9caa4dd0e50f4bb3f016d",
+        "size": 7756
+      },
+      "data/home/resource-buildings/dark-elixir-storage.json": {
+        "sha256": "bd426d039f802850269a39e6dedc52b5c1697976fba8f12cec3f77a8d6509c5d",
+        "size": 6965
+      },
+      "data/home/resource-buildings/elixir-collector.json": {
+        "sha256": "58af98447b40f95827a229773b7f89ad94dc3425db0b32dbabcecf1292d0e392",
+        "size": 10439
+      },
+      "data/home/resource-buildings/elixir-storage.json": {
+        "sha256": "532dcb5f9953597fa39318c4437a515138f6d3e9d34b8e0568015d4bb6e7a053",
+        "size": 9333
+      },
+      "data/home/resource-buildings/gold-mine.json": {
+        "sha256": "b26067ca380b9cac8a6548c7d457274b75a0e4b057d0bb26ab363bfb82df7c58",
+        "size": 10284
+      },
+      "data/home/resource-buildings/gold-storage.json": {
+        "sha256": "208945cfd69ff40149d2227403968f4eadc62cdf5d36de365a7c5432d0b7e4b0",
+        "size": 9356
+      },
+      "data/home/siege-machines/battle-blimp.json": {
+        "sha256": "3b15b5a1e3638c685947540c45703701bb60897eee0a2925dea8e733b7e51882",
+        "size": 3749
+      },
+      "data/home/siege-machines/battle-drill.json": {
+        "sha256": "bb20e8669d97ecea2b4d789700027df075b56c42b5d055b5b49d29585b8503cb",
+        "size": 3499
+      },
+      "data/home/siege-machines/flame-flinger.json": {
+        "sha256": "f1f8cf2891127e78f8fd8903c9a6a3c3b95af274a780327534c398348aa3512f",
+        "size": 3391
+      },
+      "data/home/siege-machines/log-launcher.json": {
+        "sha256": "3bdf74c348f2848dd77a2a3381857e94763a462d286d111b9726bc4e1ff8ff59",
+        "size": 4112
+      },
+      "data/home/siege-machines/siege-barracks.json": {
+        "sha256": "1931a9bb073629790e2ba4e3fd5d23d6296544ffe061d1a2317e7e4b1a56a319",
+        "size": 3442
+      },
+      "data/home/siege-machines/sky-wagon.json": {
+        "sha256": "16be85a8bc8cd2017a1ce1591feab28c46ea7271a635dfd6920e615a0bf1adcd",
+        "size": 3573
+      },
+      "data/home/siege-machines/stone-slammer.json": {
+        "sha256": "816e79347835568ff16ab5c87dc40cd1a7515ed094ee38241e317e11b4beb314",
+        "size": 4008
+      },
+      "data/home/siege-machines/troop-launcher.json": {
+        "sha256": "817cba89de5f981ba56b07d6c257fb3d86f5fb93743dec74e1d04228019f9968",
+        "size": 3153
+      },
+      "data/home/siege-machines/wall-wrecker.json": {
+        "sha256": "3a56dc5e93c05c12be724f93b88e8d79d63f3414821c4a1e8e084f572b44d871",
+        "size": 3737
+      },
+      "data/home/spells/angry-spell.json": {
+        "sha256": "2af8353bbb35b30e2c6710ed15601fcfb03ee4ed07fd7e80c1e97ad4e9a277b9",
+        "size": 2102
+      },
+      "data/home/spells/bat-spell.json": {
+        "sha256": "9c36d99531b9371907c9f25cadc6429107585a081a73e563a1ad676bc0881e4b",
+        "size": 3264
+      },
+      "data/home/spells/clone-spell.json": {
+        "sha256": "34fa9e0c6d5dc9b39a598c1fa4b76ba6fb1645af683bc2c4b289babe0e879584",
+        "size": 3413
+      },
+      "data/home/spells/earthquake-spell.json": {
+        "sha256": "280f5e4e22c8b9b23e7ac7fcc75662fc29fde2e178808ce90231161515d610d4",
+        "size": 3500
+      },
+      "data/home/spells/freeze-spell.json": {
+        "sha256": "2995870df91be47deec5c5be47c90a0a73ec282540779a8b69e2e3dc139f8f8b",
+        "size": 3032
+      },
+      "data/home/spells/haste-spell.json": {
+        "sha256": "0f5bbfcecd1a8a67c37acd9522e6dc12ead49a81cb29048a0677d33288ac32d2",
+        "size": 3118
+      },
+      "data/home/spells/healing-spell.json": {
+        "sha256": "57fd80dfcd025f2ba5606250d078323ea5d4eed8caa0794e9165ba16f2782d47",
+        "size": 5083
+      },
+      "data/home/spells/ice-block-spell.json": {
+        "sha256": "5e20dc38ef8e0824b12d03c5ee2c4619cc2b08dec4e70a973203f82b232983d5",
+        "size": 2663
+      },
+      "data/home/spells/invisibility-spell.json": {
+        "sha256": "6e5800747e75caebaaf16a988644ad32c4055521df6fa8c79bb4d55bdd363fa4",
+        "size": 1773
+      },
+      "data/home/spells/jump-spell.json": {
+        "sha256": "ef1fc9dc33cafed22cb66c8d8e2c35211592196f50ca434f172311e91a54d950",
+        "size": 2149
+      },
+      "data/home/spells/lightning-spell.json": {
+        "sha256": "0198a8e18dcbdc1db205f4f380ef5fa202c0e1a49252fa15e57b7b606c55026e",
+        "size": 4471
+      },
+      "data/home/spells/overgrowth-spell.json": {
+        "sha256": "dffe12ee09775ac4955d5fea8e7b45af4eeffdafb121d9dfcb92a634c83a59ec",
+        "size": 2182
+      },
+      "data/home/spells/poison-spell.json": {
+        "sha256": "f15cedebb1ece70950669e996db832ce9e781207b583e01b7ad7dbe7cc24ed32",
+        "size": 5204
+      },
+      "data/home/spells/rage-spell.json": {
+        "sha256": "81307b289b6a3646e102a010c36d0edfcb0b50609be7869486f2ed0d5efb1780",
+        "size": 2982
+      },
+      "data/home/spells/recall-spell.json": {
+        "sha256": "a17b9288cdcbd43edcd8f18fe7f3d523099c805190833674bb8a2534c8a8c3d5",
+        "size": 2809
+      },
+      "data/home/spells/revive-spell.json": {
+        "sha256": "a1cc721899e305cdae4f50758c5956b09c0376708cd6196d1cb7538bf84fd2b0",
+        "size": 2269
+      },
+      "data/home/spells/skeleton-spell.json": {
+        "sha256": "c4969dcd13c5ec10f1351b3936f4ebd05023b7adac2b3bc71e491ff0b620f930",
+        "size": 3337
+      },
+      "data/home/spells/totem-spell.json": {
+        "sha256": "4fec05102962f99b882beed07b6baf18e9cf3b40783c5dbae4e1bc043c39224d",
+        "size": 1971
+      },
+      "data/home/town-hall/town-hall.json": {
+        "sha256": "fb16ac01736272a64d6988268b443abb8f5bc70fdfa88b73c116abedb0be572d",
+        "size": 17228
+      },
+      "data/home/traps/air-bomb.json": {
+        "sha256": "7f4a01214b73447b645662b6fbc2b20c0c4c66a1f99b02bd2aa3fb2433b2bd21",
+        "size": 6245
+      },
+      "data/home/traps/bomb.json": {
+        "sha256": "c9dfc0ddbcf8b997d599bec52a393044116dd770f9456f63f9c522b9dc94346d",
+        "size": 6585
+      },
+      "data/home/traps/giant-bomb.json": {
+        "sha256": "84f3938aa4f7dfb0478683fede9ea3f9321ca39f1adc5ca88481d38126b300c7",
+        "size": 6246
+      },
+      "data/home/traps/giga-bomb.json": {
+        "sha256": "9ba976827beb648595814d884d14d9b3e5359e11c8c3e640cf68944d34b850d4",
+        "size": 3070
+      },
+      "data/home/traps/seeking-air-mine.json": {
+        "sha256": "029bd97468c1211dadb5b86b82c1993d349fce38bc787c4cb91509a193a48957",
+        "size": 4505
+      },
+      "data/home/traps/skeleton-trap.json": {
+        "sha256": "31e67209f77e9f7ceb8a4136c9da1d12470eec1e82e6d755e975cbbdd0ede646",
+        "size": 3957
+      },
+      "data/home/traps/spring-trap.json": {
+        "sha256": "cd572728a8cb529a34373eeb9239061256a760e64a4c2c7363b991f4c39c0342",
+        "size": 6786
+      },
+      "data/home/traps/tornado-trap.json": {
+        "sha256": "f907ed6f1744af7641921ad0be7ef5da59e0c234318d09872fd33d80cd840ecb",
+        "size": 2735
+      },
+      "data/home/troops/apprentice-warden.json": {
+        "sha256": "bff551a271f94e86dfef0255e1390f64f2b4dbe77f7da23988d93a98e549e948",
+        "size": 2875
+      },
+      "data/home/troops/archer.json": {
+        "sha256": "41123faddea23ba64af84fea74a99750be6d56ff3b8c34e76b4bc663301e5aee",
+        "size": 10227
+      },
+      "data/home/troops/baby-dragon.json": {
+        "sha256": "b5f35f5d5bfde6c772033be8caaaaad1c05dd18acb457066bf87029b16c19745",
+        "size": 11353
+      },
+      "data/home/troops/balloon.json": {
+        "sha256": "3f26396b035f453abfdf22eaa2f9df17153c76501b5e262ff36674230db2cd3b",
+        "size": 9659
+      },
+      "data/home/troops/barbarian.json": {
+        "sha256": "81f2a9280cc957245e9a8f70e51365375c56654c235598fd0260f7784d2dd2a9",
+        "size": 9275
+      },
+      "data/home/troops/bowler.json": {
+        "sha256": "424f95e58e7a0be18c21033a36cb6ada76f9d33e125fa8e833ec7bfa9c10110e",
+        "size": 8621
+      },
+      "data/home/troops/dragon-rider.json": {
+        "sha256": "af62f8ce68702b8a255350a2c2cf3282211a11a16f9f6a9b93ce487c8635bfcb",
+        "size": 3932
+      },
+      "data/home/troops/dragon.json": {
+        "sha256": "a7c4ed18bb5095e534139d6d1bc76dd568539b8f134d927013e14ba02ab4ec73",
+        "size": 11090
+      },
+      "data/home/troops/druid.json": {
+        "sha256": "82c289f2bd25ba4d1f91de8b6ec081f4d6d0cc392d4d3d444735103af80cbf8d",
+        "size": 4347
+      },
+      "data/home/troops/electro-dragon.json": {
+        "sha256": "298fa0ac7edacaaa6992ec77a5e0cc0d47b4ad9a3c1316c5b31d2b4b07595d5d",
+        "size": 5711
+      },
+      "data/home/troops/electro-titan.json": {
+        "sha256": "7f258added0a4067a76faa515876df549d05f0f365861edaab6b14d1f4d9926c",
+        "size": 3746
+      },
+      "data/home/troops/furnace.json": {
+        "sha256": "81754aefdd07531b5072d898525a3f6349c54982a59d4d92abf0f949cc3ddbd9",
+        "size": 2533
+      },
+      "data/home/troops/giant.json": {
+        "sha256": "b976adb4a52a0a6517be531096b186abbd4011528ea67a866b955f5b32a4d8d2",
+        "size": 10030
+      },
+      "data/home/troops/goblin.json": {
+        "sha256": "642fc4d5b583c1e5fddcf4a50058f873b883958de11f0c858df0c8ee84360d78",
+        "size": 7153
+      },
+      "data/home/troops/golem.json": {
+        "sha256": "fff8853adab52e88bc8bcb757d5f720780aa3f52ddf8d9296d48c6d8b70f16b2",
+        "size": 9137
+      },
+      "data/home/troops/headhunter.json": {
+        "sha256": "4bcdc0296b94d690acfe8eeb8854e86a74c120988c7421d7b85dd49837a3dfaa",
+        "size": 3302
+      },
+      "data/home/troops/healer.json": {
+        "sha256": "7569b8596bb447397aa3898fc9c695557079bc734909397ac43111f8563aa8d5",
+        "size": 7104
+      },
+      "data/home/troops/hog-rider.json": {
+        "sha256": "dc689b31770e31034a0ffa307babc3bf17b1a6f71cdfc86ff94436971c4aa7ec",
+        "size": 10935
+      },
+      "data/home/troops/ice-golem.json": {
+        "sha256": "77d2030f5dcfb3a5664dfa3003c48936418318fb6c2e13a355decd0bb8f5dfc7",
+        "size": 6133
+      },
+      "data/home/troops/lava-hound.json": {
+        "sha256": "ce8b386b5d8468ee526189a0a6de2558369cbfc6164c04a724896b834be5591d",
+        "size": 8923
+      },
+      "data/home/troops/meteor-golem.json": {
+        "sha256": "71d29a7e60dc875397799942770b4ebfb6f5dbc42ceaa4cb554e60f6f18774a5",
+        "size": 2243
+      },
+      "data/home/troops/miner.json": {
+        "sha256": "385e31988252ea9c3246e204d162db2d5771969ea8ff5172cc18ec93d4595094",
+        "size": 9817
+      },
+      "data/home/troops/minion.json": {
+        "sha256": "c6b947f0bce556f82a7d90cf0a16fa6df0bb0eb35a27e8e4d1aa418d662b7ba7",
+        "size": 10594
+      },
+      "data/home/troops/pekka.json": {
+        "sha256": "a08428a5849fe8e6fa45f31edddba3f4a2206721cad4579eb461e0c2045280e4",
+        "size": 7159
+      },
+      "data/home/troops/root-rider.json": {
+        "sha256": "4bd318d30f662bb7739b110f7574eebd3e8e176b29eac0195492cf430d85c6c7",
+        "size": 3090
+      },
+      "data/home/troops/ruin-witch.json": {
+        "sha256": "a0eb4893a6300949ef6bde41d6a43ec1d3f7bb2f09ddd161f7a9a2f0b59b89f3",
+        "size": 3041
+      },
+      "data/home/troops/thrower.json": {
+        "sha256": "c718f7488c795da39f1d00f26cec8a09e3881a2f7e8020ab9c1e3d6cf0a7bc06",
+        "size": 2697
+      },
+      "data/home/troops/valkyrie.json": {
+        "sha256": "b6a57aef87a2c3bf5355c4763c48e07c945e1556444cf5c3d05cc344fefcb618",
+        "size": 9057
+      },
+      "data/home/troops/wall-breaker.json": {
+        "sha256": "411b25015c4cd12725be7708ea9b6c12f5ef8688a5022fbab9b7a5b443ee6a13",
+        "size": 11407
+      },
+      "data/home/troops/witch.json": {
+        "sha256": "bc0e2a2c20381b5c4644354329779a1f45d3894a16e72423e57560039fb5a8ee",
+        "size": 7354
+      },
+      "data/home/troops/wizard.json": {
+        "sha256": "f320e440d3fe78a983a9c9b26a9c8e16138aaf0bdef79eb63416ffec597d8b20",
+        "size": 10286
+      },
+      "data/home/troops/yeti.json": {
+        "sha256": "683c6fd57f61b59e1329eeb21eb2b937569879cce6ccd406737ee42f531f8097",
+        "size": 6893
+      },
+      "data/home/walls/wall.json": {
+        "sha256": "50fc91a19eaad0def3fb779b432d7e4d451792114a524384397fa1c5175ba749",
+        "size": 8960
+      },
+      "feed.json": {
+        "sha256": "ff2b72ec8a71b403d247b061c5d0edb0c59dfe0dbea8f199f3451de2ece26cb8",
+        "size": 2069136
+      }
+    },
+    "obtained_at": "2026-10-01T08:57:01.125138+00:00",
+    "schema_version": "public-source-snapshot-v1",
+    "usage": "Research only; source code license is not blanket permission for game assets."
+  },
+  "reviewed_at": "2026-10-02",
+  "schema": "reviewed-level-only-catalogue-v1",
+  "scope": "home-builder-levels-without-equipment-helpers-v2"
+}

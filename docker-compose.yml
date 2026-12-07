@@ -1,0 +1,37 @@
+services:
+  bot:
+    build: .
+    env_file: ${CLANWARS_ENV_FILE:-.env}
+    command: sh -c "alembic upgrade head && python -m app.main"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - reports:/data/reports
+    restart: unless-stopped
+    init: true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import pathlib,time; p=pathlib.Path('/tmp/clanwars-ready'); assert p.is_file() and time.time()-p.stat().st_mtime<45"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+  postgres:
+    image: postgres:16-alpine@sha256:721873c34ceb9f8d8fc265984940dc982404c105f19ad51be9fdc5970a6080ea
+    environment:
+      POSTGRES_DB: clanwars
+      POSTGRES_USER: clanwars
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U clanwars -d clanwars"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  reports:

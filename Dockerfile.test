@@ -1,0 +1,14 @@
+FROM python:3.12-slim@sha256:f77ac9e44ae96ef2c90b8053ea08c31f8be030f824196b0ae4db6d462c84e51f
+
+ENV PYTHONPATH=/app
+WORKDIR /app
+COPY pyproject.toml build-tools.lock requirements.lock requirements-dev.lock alembic.ini ./
+RUN pip install --no-cache-dir --require-hashes -r build-tools.lock
+RUN pip install --no-cache-dir --require-hashes -r requirements-dev.lock
+COPY app ./app
+COPY migrations ./migrations
+COPY tests ./tests
+COPY scripts ./scripts
+COPY docs/village-catalog-resolution.json ./docs/village-catalog-resolution.json
+
+CMD ["sh", "-c", "alembic upgrade head && pytest -q"]
