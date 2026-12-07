@@ -1,0 +1,56 @@
+name: Bug report / Сообщить об ошибке
+description: Report a reproducible problem / Сообщить о воспроизводимой ошибке
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before submitting, search for a similar open issue. Do not include passwords, bot/API tokens, player data, Telegram IDs, database dumps, or unredacted production logs.
+        Перед отправкой проверьте похожие Issues. Не прикладывайте пароли, токены бота/API, данные игроков, Telegram ID, дампы базы или неочищенные рабочие логи.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened? / Что произошло?
+      description: Describe the problem in a few sentences. / Опишите проблему в нескольких предложениях.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / Как повторить
+      description: List the steps and use synthetic clan/player data. / Перечислите шаги и используйте синтетические данные клана и игроков.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior / Ожидаемое поведение
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior / Фактическое поведение
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / Среда
+      description: |
+        Include versions of Python, Docker Compose, and PostgreSQL where relevant. Do not include server addresses or credentials.
+        Укажите версии Python, Docker Compose и PostgreSQL, если это важно. Не указывайте адрес сервера и учётные данные.
+      render: text
+    validations:
+      required: false
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check / Проверка данных
+      options:
+        - label: I checked that this report contains no secrets or production/private data. / Я проверил(а), что в Issue нет секретов и рабочих/личных данных.
+          required: true
