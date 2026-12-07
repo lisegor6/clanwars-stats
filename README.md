@@ -86,7 +86,7 @@
 2. Клонируйте репозиторий и подготовьте локальный файл окружения:
 
 ~~~bash
-git clone <URL-вашего-приватного-репозитория> clanwars-stats
+git clone <URL-репозитория> clanwars-stats
 cd clanwars-stats
 cp .env.example .env
 ~~~
@@ -149,6 +149,15 @@ docker compose exec -T postgres pg_dump -U clanwars clanwars > clanwars-$(date +
 | `scripts` | Вспомогательные и эксплуатационные скрипты. |
 | `tests` | Автоматизированные проверки проекта. |
 | `Dockerfile`, `docker-compose.yml` | Сборка приложения и запуск бота с PostgreSQL. |
+
+### Участие в разработке
+
+Сообщество может сообщать об ошибках и предлагать улучшения через GitHub Issues, а изменения присылать через pull request из fork. Перед крупной работой сначала обсудите предложение в Issue. Порядок разработки, локальные проверки, требования к данным и миграциям описаны в [CONTRIBUTING.md](CONTRIBUTING.md).
+
+- [Сообщить об ошибке](.github/ISSUE_TEMPLATE/bug_report.yml)
+- [Предложить улучшение](.github/ISSUE_TEMPLATE/feature_request.yml)
+- [Шаблон pull request](.github/PULL_REQUEST_TEMPLATE.md)
+
 
 ### Документация
 
@@ -233,7 +242,7 @@ The first administrator to connect a clan becomes its owner and manages access t
 2. Clone the repository and prepare a local environment file:
 
 ~~~bash
-git clone <your-private-repository-url> clanwars-stats
+git clone <your-repository-url> clanwars-stats
 cd clanwars-stats
 cp .env.example .env
 ~~~
@@ -296,6 +305,15 @@ Keep API keys, `.env`, database dumps, and generated reports in a protected back
 | `scripts` | Helper and operations scripts. |
 | `tests` | Automated project checks. |
 | `Dockerfile`, `docker-compose.yml` | Application image and bot/PostgreSQL services. |
+
+### Contributing
+
+Community members can report bugs and suggest improvements through GitHub Issues, then submit changes in a pull request from a fork. Discuss larger changes in an Issue first. The development workflow, local checks, data handling, and migration requirements are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+- [Report a bug](.github/ISSUE_TEMPLATE/bug_report.yml)
+- [Request a feature](.github/ISSUE_TEMPLATE/feature_request.yml)
+- [Pull request template](.github/PULL_REQUEST_TEMPLATE.md)
+
 
 ### Documentation
 
