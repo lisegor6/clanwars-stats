@@ -1,0 +1,39 @@
+name: Feature request / Предложить улучшение
+description: Suggest a change and explain the need / Предложить изменение и объяснить зачем
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues first. Do not include secrets or production/private data.
+        Сначала проверьте существующие Issues. Не прикладывайте секреты и рабочие/личные данные.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need / Проблема или потребность
+      description: Who encounters this and in what situation? / Кто и в какой ситуации сталкивается с проблемой?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change / Предлагаемое изменение
+      description: Describe the behavior you would like to see. / Опишите желаемое поведение.
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact and boundaries / Последствия и границы
+      description: |
+        Could this affect clan data isolation, permissions, war calculations, CWL, reports, or migrations?
+        Может ли изменение затронуть разделение данных кланов, права доступа, расчёты войн, CWL, отчёты или миграции?
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered / Альтернативы
+      description: Other approaches you considered. / Какие ещё варианты вы рассматривали?
+    validations:
+      required: false
